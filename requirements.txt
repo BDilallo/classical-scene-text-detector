@@ -1,0 +1,5 @@
+numpy>=2.2
+opencv-python>=4.12
+shapely>=2.0
+scikit-image>=0.25
+PyYAML>=6.0
